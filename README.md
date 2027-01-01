@@ -38,3 +38,5 @@ $ make
 $ mpirun -np [number proc] ./step-fsi parameters_FSI_1_2_3_benchmarks.prm
 ```
 
+## Test cases
+Different test cases can be chosen directly in the cc file by test_case = "FSI1" and so forth. All are extensions of the well-known two-dimensional FSI benchmarks.
