@@ -8,7 +8,7 @@ The derivation is realized in a general manner that serves for different time st
 Spatial discretization is based on a Galerkin finite element scheme. The nonlinear system is solved by a Newton method. 
 Using this approach, the Jacobian matrix is constructed by exact computation of the directional derivatives. 
 Therein, the linear systems are either solved MUMPS in a parallel fashion. The implementation using the 
-software library package [deal.II](www.dealii.org) serves for the computation of different fluid-structure configurations. 
+software library package [deal.II](https://dealii.org/) serves for the computation of different fluid-structure configurations. 
 
 # Fluid-Structure-Interaction in deal.II (9.7.0) - fsi-3d
 
