@@ -22,7 +22,9 @@ The underlying open-source software library is
 
 https://www.dealii.org
 
-The latest tested version of this code is based on deal.II version 9.7.0 (Jan 2027)
+The latest tested version of this code is based on deal.II version 9.7.0 (Jan 2027). 
+Related reference values for FSI1-3d can be found in [Wick, 2011](https://www.sciencedirect.com/science/article/pii/S0045794911000629) and 
+[Wick, 2011, Diss.](https://archiv.ub.uni-heidelberg.de/volltextserver/12992/).
 
 # Files, installing and running
 This repository contains several cc files with the entire implementation 
