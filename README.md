@@ -24,7 +24,7 @@ https://www.dealii.org
 
 The latest tested version of this code is based on deal.II version 9.7.0 (Jan 2027). 
 Related reference values for FSI1-3d can be found in [Wick, 2011](https://www.sciencedirect.com/science/article/pii/S0045794911000629) and 
-[Wick, 2011, Diss.](https://archiv.ub.uni-heidelberg.de/volltextserver/12992/).
+[Wick, 2011, Diss.](https://archiv.ub.uni-heidelberg.de/volltextserver/12992/). Moreover, a FSI3-3d configuration was considered in [Failer, Richter, 2020](https://link.springer.com/article/10.1007/s10915-019-01113-y).
 
 # Files, installing and running
 This repository contains several cc files with the entire implementation 
